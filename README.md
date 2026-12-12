@@ -47,9 +47,8 @@
 
 - PostgreSQL
 - pgAdmin 4
-- SQL
 - Microsoft Power BI
-- DAX
+
 
 ## توضیحات
 
